@@ -122,3 +122,13 @@ Los resultados contemplan:
 ## 9. Autores
 
 Proyecto académico: **CDMX: Destino en dos voces**.
+
+---
+
+## Autor y contacto
+
+Alberto Delgado Zavala**  
+Correo electrónico: albertozavala1029@gmail.com
+
+*Proyecto:** CDMX: Destino en dos voces  
+*Universidad:** Universidad de Guanajuato
